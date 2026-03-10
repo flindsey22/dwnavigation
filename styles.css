@@ -1,0 +1,26 @@
+@charset "utf-8";
+ul {
+    margin: 0px;
+    padding: 0px;
+    list-style-type: none;
+    overflow: hidden;
+    background-color: #292929;
+    justify-content: center;
+    display: flex;
+}
+
+li {
+    float: left;
+    
+}
+li a {
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    color: #FAFAFA;
+    padding: 14px;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+}
